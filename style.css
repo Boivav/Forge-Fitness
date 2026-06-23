@@ -1,0 +1,725 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-display:'Space Grotesk', sans-serif;
+}
+
+body{
+    background:#110101;
+    color:white;
+    min-height: 100vh;
+    padding:0 40px;
+    box-sizing: border-box
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    height:100px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.dot{
+    width:12px;
+    height:12px;
+    background:#B6FF2E;
+    border-radius:50%;
+}
+
+.logo h3{
+    font-size:2rem;
+    font-weight:700;
+}
+
+.joinBtn{
+    background:#B6FF2E;
+    color:black;
+    border:none;
+    padding:18px 40px;
+    border-radius:8px;
+    font-size:1.2rem;
+    font-weight:800;
+    cursor:pointer;
+}
+.joinBtn:hover{
+    transform: scale(1.05);
+}
+
+/* ================= HERO ================= */
+
+.parentContainer1{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    min-height:calc(100vh - 100px);
+}
+
+/* ================= LEFT ================= */
+
+.leftContainer1{
+    width:55%;
+}
+
+.leftContainer1 h1{
+    font-size:6rem;
+    font-weight:800;
+    line-height:1;
+    margin-bottom:35px;
+}
+
+.leftContainer1 h1 span{
+    display:block;
+    color:#B6FF2E;
+}
+
+.description{
+    color:#B0B0B0;
+    font-size:1.8rem;
+    line-height:1.7;
+    max-width:700px;
+    margin-bottom:60px;
+}
+
+/* ================= BUTTONS ================= */
+
+.buttons1{
+    display:flex;
+    align-items:center;
+    gap:45px;
+}
+
+.buttons1 button:first-child{
+    background:#B6FF2E;
+    color:black;
+    border:none;
+    padding:22px 50px;
+    border-radius:8px;
+    font-size:1.3rem;
+    font-weight:800;
+    cursor:pointer;
+}
+.buttons1 button:first-child:hover{
+    transform: scale(1.05);
+}
+
+.buttons1 button:last-child{
+    background:none;
+    color:white;
+    border:none;
+    font-size:1.3rem;
+    border-bottom:1px solid rgba(255,255,255,0.2);
+    padding-bottom:8px;
+    cursor:pointer;
+}
+
+/* ================= RIGHT ================= */
+
+.rightContainer1{
+    width:35%;
+    height:650px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    
+    align-items: flex-end;
+
+    padding:40px 40px;
+
+    border-radius:20px;
+
+    background: #110101;
+}
+
+.info{
+    text-align:right;
+}
+
+.info h1{
+    font-size:5rem;
+    font-weight:800;
+    color:white;
+}
+
+.info h1 span{
+    color:#B6FF2E;
+}
+
+.info h3{
+    color:#8A8A8A;
+    letter-spacing:2px;
+    font-weight:400;
+}
+.navbar1{
+    margin-top: 200px;
+    display: flex;
+    gap: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+}
+.logo2{
+    height: 2px;
+    width: 40px;
+    background-color: #B6FF2E;
+    margin-top: 62px;
+}
+.navbar1 h3{
+    color: #B6FF2E;
+    font-size:  x-large;
+    letter-spacing: 2px;
+    margin-top: 50px;
+}
+.page1 h1{
+    margin-top: 100px;
+    font-size: xxx-large;
+}
+.text1 {
+    display: flex;
+    gap:500px
+}
+.text1 p{
+    margin-top: 30px;
+    font-size: x-large;
+    color:#B0B0B0;
+}
+.text1 button{
+    background:none;
+    color:white;
+    border:none;
+    font-size:1.3rem;
+    border-bottom:2px solid rgba(255,255,255,0.2);
+    padding-bottom:8px;
+    cursor:pointer;
+    margin-left: 250px;
+}
+
+.PowerHIIT{
+    display: flex;  
+    gap: 20px;
+}
+.Powerlifting{
+     margin-top: 60px;
+     width: 350px;
+    height: 550px;
+    padding: 40px;
+
+     background:
+        radial-gradient(
+            circle at center,
+            rgba(144, 238, 144, 0.35) 0%,
+            rgba(50, 205, 50, 0.15) 40%,
+            rgba(0, 0, 0, 1) 80%
+        );
+
+
+    background-color: #000;
+     color: white;
+}
+.Powerlifting h3{
+    margin-top: 300px;
+    margin-bottom: 20px;
+    border: 1px solid #B6FF2E;
+    width: 120px;
+    color: #B6FF2E;
+    padding: 5px;
+}
+.Powerlifting h2{
+    margin-bottom: 10px;
+}
+.Powerlifting p{
+    color: #B0B0B0;
+    font-size: medium;
+}
+.logoP{
+    display: flex;
+
+    margin-top: 20px;
+    color: #9a9a9a;
+}
+.HIIT{
+     margin-top: 60px;
+     width: 350px;
+    height: 550px;
+    padding: 40px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(0, 80, 255, 0.4) 0%,
+            rgba(0, 40, 120, 0.2) 35%,
+            rgba(0, 0, 0, 1) 80%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(0, 150, 255, 0.12) 0%,
+            rgba(0, 0, 0, 0) 30%
+        );
+    background-color: #000;
+     color: white;
+}
+.HIIT h3{
+    margin-top: 300px;
+    margin-bottom: 20px;
+    border: 1px solid #B6FF2E;
+    width: 120px;
+    color: #B6FF2E;
+    padding: 5px;
+}
+.HIIT h2{
+    margin-bottom: 10px;
+}
+.HIIT p{
+    color: #B0B0B0;
+    font-size: medium;
+}
+.YOGA{
+     margin-top: 60px;
+     width: 350px;
+    height: 550px;
+    padding: 40px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 0, 128, 0.45) 0%,
+            rgba(255, 20, 147, 0.20) 35%,
+            #000 80%
+        );
+
+    background-color: #000;
+     color: white;
+}
+.YOGA h3{
+    margin-top: 300px;
+    margin-bottom: 20px;
+    border: 1px solid #B6FF2E;
+    width: 120px;
+    color: #B6FF2E;
+    padding: 5px;
+}
+.YOGA h2{
+    margin-bottom: 10px;
+}
+.YOGA p{
+    color: #B0B0B0;
+    font-size: medium;
+}
+.CrossForge{
+     margin-top: 60px;
+     width: 350px;
+    height: 550px;
+    padding: 40px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 255, 150, 0.35) 0%,
+            rgba(255, 240, 100, 0.15) 40%,
+            rgba(0, 0, 0, 1) 80%
+        );
+
+
+    background-color: #000;
+     color: white;
+}
+.CrossForge h3{
+    margin-top: 300px;
+    margin-bottom: 20px;
+    border: 1px solid #B6FF2E;
+    width: 140px;
+    color: #B6FF2E;
+    padding: 5px;
+}
+.CrossForge h2{
+    margin-bottom: 10px;
+}
+.CrossForge p{
+    color: #B0B0B0;
+    font-size: medium;
+}
+.logoP{
+    margin-top: 20px;
+     gap: 50px;
+    color: #9a9a9a;
+}
+.page1{
+    border-bottom: 1px solid black;
+}
+.logo22{
+    width: 40px;
+    height: 2px;
+    color: #B6FF2E;
+}
+.navbar2 h3{
+    margin-top: 100px;
+    color: #B6FF2E;
+    font-size:  x-large;
+    border-top: 1px solid  rgba(255,255,255,0.2);
+}
+.text1{
+    display: flex;
+    justify-content: space-between;
+}
+.text1 p{
+    margin-top: 100px;
+}
+.teach{
+    margin-top: 100px;
+    font-size: xxx-large;
+    width: 800px; 
+}
+.teachers{
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 80px;
+    border-bottom: 1px solid #8A8A8A;
+}
+.teacher1{
+    margin-top: 150px;
+    padding: 20px;
+    padding-top: 350px;
+    height: 550px;
+    width: 430px;
+    color: white;
+    background-color:#110101;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+    box-sizing: border-box;
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(144, 238, 144, 0.35) 0%,
+            rgba(50, 205, 50, 0.15) 40%,
+            rgba(0, 0, 0, 1) 80%
+        );
+
+    border-radius: 5px;
+    background-color: #000;
+    
+}
+.teacher1 h2{
+    font-size: 2.0rem;
+}
+.teacher1 h3{
+    margin-top: 10px;
+    color: #B6FF2E;
+}
+.teacher1 p{
+    margin-top: 15px;
+
+}
+.downInfo{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    border-top: 1px solid rgba(255, 255, 150, 0.35);
+    gap: 15px;
+}
+.first h3{
+    color:#B6FF2E;
+}
+.exp{
+    color:white;
+}
+.plus{
+    color: #B6FF2E;
+}
+#DARIUS{
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(0, 80, 255, 0.4) 0%,
+            rgba(0, 40, 120, 0.2) 35%,
+            rgba(0, 0, 0, 1) 80%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(0, 150, 255, 0.12) 0%,
+            rgba(0, 0, 0, 0) 30%
+        );
+    background-color: #000;
+}
+#PRIYA{
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 0, 128, 0.45) 0%,
+            rgba(255, 20, 147, 0.20) 35%,
+            #000 80%
+        );
+
+    background-color: #000;
+}
+#MARCUS{
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(255, 255, 150, 0.35) 0%,
+            rgba(255, 240, 100, 0.15) 40%,
+            rgba(0, 0, 0, 1) 80%
+        );
+
+
+    background-color: #000;
+}
+.membership{
+    min-height:40vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.tag{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:30px;
+}
+
+.line{
+    width:40px;
+    height:2px;
+    background:#b6ff3b;
+}
+
+.tag p{
+    color:#b6ff3b;
+    letter-spacing:3px;
+    font-size:18px;
+    font-weight:700;
+}
+
+.membership h1{
+    font-size:70px;
+    font-weight:800;
+    line-height:1.1;
+    margin-bottom:30px;
+}
+
+.subtitle{
+    max-width:800px;
+    color:#8a8a8a;
+    font-size:22px;
+    line-height:1.8;
+}
+.plans{
+    display: flex;
+    justify-content: space-evenly;
+}
+.plan1{
+    width: 350px;
+    padding: 30px;
+    display: flex;
+    background:#0b0d12;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+     border:1px solid #2a2a2a;
+}
+#basic{
+    color: #8A8A8A;
+    margin-bottom: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 1.4rem;
+    margin-left: 10px;
+    color: #8A8A8A;
+}
+.plan1 h3{
+    font-size:5rem;
+    margin:0;
+    line-height:1;
+}
+.dollar{
+    display: flex;
+}
+.symbol1{
+    font-size: 2.4rem;
+    margin-top: 7px;
+    color:#8A8A8A;
+}
+#per{
+    font-size: 1.4rem;
+    color: #8A8A8A;
+}
+.features{
+    font-size: 1.4rem;
+}
+.grey{
+    color: #8A8A8A;
+    font-size: 1.4rem;
+}
+.tick, .wrong{
+     width:32px;
+    height:32px;
+    border-radius:50%;
+    font-size:16px;
+    font-weight:bold;
+}
+.tick{
+    background:#1c2b10;
+    color:#9cff3c;
+}
+
+.wrong{
+    background:#1a1a1a;
+    color:#555;
+}
+.jik{
+    display: flex;
+    align-items: flex-start;
+}
+.jik p{
+    margin:0
+}
+.rightwrong{
+    align-items: center;
+    text-align: left;
+    line-height: 45px;
+}
+.getStart{
+    background: #39ff14; /* Neon Green */
+    color: #000;
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    box-shadow:
+        0 0 10px rgba(57,255,20,0.5),
+        0 0 20px rgba(57,255,20,0.3);
+
+    transition: all 0.3s ease;
+}
+.getStart:hover{
+    transform: translateY(-3px);
+    box-shadow:
+        0 0 15px rgba(57,255,20,0.7),
+        0 0 30px rgba(57,255,20,0.5);
+}
+.fa-circle-check{
+    color:#39ff14;
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+.fa-circle-xmark{
+    color: #8A8A8A;
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+#oh1{
+    margin-top: 13px;
+}
+#oh2{
+    margin-top: 13px;
+}
+.pageFinal{
+    height: 1000px;
+    padding: 20px;
+}
+.navbarF{
+    display: flex;
+    margin-top: 100px;
+    border-top: 1px solid #8A8A8A;
+}
+.navbarF p{
+    margin-top: 50px;
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    color: #9cff3c;
+    margin-left: 10px;
+}
+.finalL{
+    width: 40px;
+    height: 2px;
+    background: #9cff3c;
+    margin-top: 62px;
+}
+.topPart{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 70px;
+}
+.topPart h1{
+    font-size: 3.4rem;
+}
+.star{
+     color: #9eff00;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+.sidebar{
+    display: flex;
+    gap: 20px;
+}
+.eksath{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.eksath p{
+    font-size: 2.5 rem;
+}
+.review1{
+    width: 400px;
+    height: 200px;
+    margin-top: 100px;
+
+}
+.quote-icon{
+    font-size: 60px;
+    color: #9eff00;
+    line-height: 1;
+}
+#rev1{
+    font-size: 1.6rem;
+    font-style: italic;
+}
+.person{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-between;
+}
+.person p{
+    font-size: 1.4rem;
+    margin-left: 15px;
+    color: #8A8A8A;
+}
+.person h3{
+    font-size: 1.8rem;
+    color: white;
+    margin-left: 15px;
+}
+.reviewss{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+.downF{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 5px;
+}
